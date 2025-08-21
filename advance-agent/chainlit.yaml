@@ -1,0 +1,22 @@
+chainlit: 2.4.1
+
+#interface settings
+
+ui:
+  name: "Chainlit Chatbot"
+  description: "A simple Question Answering Stateful Chatbot"
+
+#Message settings
+  default_expand_message: true
+
+#Auth
+  auth:
+   required: True
+   providers:
+    - github
+
+# OAuth Configuration
+  oauth_providers:
+    github:
+      client_id: ${OAUTH_GITHUB_CLIENT_ID}
+      client_secret: ${OAUTH_GITHUB_CLIENT_SECRET}
